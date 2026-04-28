@@ -20,7 +20,7 @@ python train.py --weights train_model.pt
 
 ## Data
 
-* Please contact lijinzhe@pjlab.org.cn for data acquisition.
+* The dataset is available on ModelScope: [JinzheAI/WeedStemDetection](https://modelscope.cn/datasets/JinzheAI/WeedStemDetection).
 
 ## Citation
 
